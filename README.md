@@ -1,7 +1,11 @@
-# THC Music Bot for Discord
+# THC Music Bot for Discord — duplicate repository
 
-Status: **duplicate empty placeholder / not deployable**.
+This repository is retained only as a compatibility/archive pointer.
 
-This repository currently contains no working Discord music bot. It should not become a second competing implementation unless there is a clearly different product requirement.
+The canonical working implementation is:
 
-Prefer consolidating future music-bot development into one canonical repository with documented audio-source legality, Discord permissions, voice-room behavior, security controls, queue/rate limits, tests, and hosting instructions. Until then, keep this repository out of the public DTFSeeds application suite.
+**`dtfgenetics/thc-discord-bot-for-music-`**
+
+Do not add a second production bot here. The canonical repository now contains the Discord voice runtime, per-server queue, slash commands, public-audio URL policy, tests, environment template, and CI.
+
+If this duplicate name is linked from an old document, issue, or bookmark, update that reference to the canonical repository before removing or archiving this repo in the GitHub UI.
